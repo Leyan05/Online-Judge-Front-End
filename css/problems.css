@@ -1,0 +1,169 @@
+@charset "UTF-8";
+
+/* General layout*/
+
+main{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 70px;
+}
+
+/*Problems list styles*/
+
+div.problem_list{
+    margin-right: 30px;
+}
+
+div.problem_list h1{
+    font-weight: 400;
+    font-size: 2em;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    border-bottom: 1px #cccccc solid;
+}
+
+/*Pagination bar styles*/
+div.pagination_bar{
+    margin-bottom: 70px;
+}
+
+div.pagination_bar ul li{
+    display: inline;
+    border: 1px #ccc solid;
+    padding: 10px;
+    width: 16px;
+    text-align: center;
+    list-style: none;
+    float: left;
+    background-color: var(--color1);
+}
+
+div.pagination_bar ul li:first-of-type{
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+div.pagination_bar ul li:last-of-type{
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+div.pagination_bar ul li:not(.points):hover{
+    background-color: var(--color2);
+}
+
+/* Table styles*/
+
+div.problem_list table{
+    width: 100%;
+}
+
+div.problem_list a{
+    text-decoration: none;
+    color: var(--color3);
+}
+
+div.problem_list th{
+    font-weight: bold;
+}
+
+div.problem_list th, div.problem_list td{
+    border: 1px solid #cccccc;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+div.problem_list table  tr:first-of-type{
+    background-color: var(--color1);
+}
+
+div.problem_list tr > td:not(td:first-of-type){
+    text-align: center;
+}
+
+div.problem_list tr > td:first-of-type{
+    color: var(--color3);
+}
+
+div.problem_list table tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+
+/* Side bar styles*/
+
+div.side_bar{
+    margin-right: 40px;
+    border: 1px #ccc solid;
+    border-radius: 5px;
+    max-height: 15em;
+}
+
+div.side_bar h1{
+    text-align: center;
+    padding: 5px;
+    background-color: var(--color1);
+    border-bottom: 2px #ccc solid;
+    font-weight: bold;
+}
+
+div.side_bar input#search, #category{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    width: 100%;
+}
+
+div.side_bar div.search_bar{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+div.side_bar div{
+    margin-top: 8px;
+}
+
+div.side_bar div.buttons{
+    margin: 10px;
+    float: right;
+}
+
+div.side_bar div.buttons button{
+    color: white;
+    background-color: var(--color3);
+}
+
+/* Mobile styles*/
+@media screen and (max-width: 1030px) {
+
+    /* Adjusting side bar to go on top*/
+    main{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: left;
+    }
+
+    .problem_list{
+        margin-top: 20px;
+    }
+
+    .problem_list table{
+        height: auto;
+    }
+
+    .side_bar{
+        max-width: 500px;
+    }
+
+    
+
+    /* Hidding some table column*/
+    .problem_list table th:nth-child(2), .problem_list table td:nth-child(2){
+        display: none;
+    }
+
+    .problem_list table th:nth-child(4), .problem_list table td:nth-child(4){
+        display: none;
+    }
+}

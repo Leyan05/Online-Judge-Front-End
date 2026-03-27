@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/footer-and-header-styles.css">
+    <link rel="stylesheet" href="css/optimizing-trips.css">
+    <title>Optimizing trips</title>
+</head>
+<body>
+
+    <header>
+        <div class="mobile_nav hide_on_desktop">
+            <div class="bar_mobile">
+                <input type="checkbox" id="nav_menu">
+                <label for="nav_menu"><img class="bars_icon" src="images/icon-bars.png" alt="menu bars"></label>
+                <nav class="hide_on_desktop">
+                    <ul class="mobile_navigation">
+                        <li><a href="index.html" class="nav_img">Home</a></li>
+                        <li><a href="problems.html" class="nav_text">Problems</a></li>
+                        <li><a href="#" class="nav_text">Users</a></li>
+                        <li><a href="contests.html" class="nav_text">Contests</a></li>
+                        <li><a href="faq.html" class="nav_text">FAQ</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="log_mobile">
+                <a href="#" class="log_in">Log in</a>
+                <a href="#" class="log_out">Sign in</a>
+            </div>
+            <div class="side_mobile">
+                <img class="side_bar_icon" src="images/icons-ellipsis-v.png" alt="menu side">
+            </div>
+        </div>
+        <nav class="hide_on_mobile">
+            <ul class="desktop_nav">
+                <li><a href="index.html" class="nav_img"><img class="logo" src="images/codeforces-sponsored-by-ton.png" alt="Codeforces Logo"></a></li>
+                <li><a href="problems.html" class="nav_text">Problems</a></li>
+                <li><a href="#" class="nav_text">Users</a></li>
+                <li><a href="contests.html" class="nav_text">Contests</a></li>
+                <li><a href="faq.html" class="nav_text">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="log_section hide_on_mobile">
+            <a href="#" class="log_in">Log in</a>
+            <a href="#" class="log_out">Sign in</a>
+        </div>
+
+    </header>
+
+    <main>
+    <section class="statement">
+        
+        <h1>Optimizing trips</h1>
+
+        <p>Tired of life on his island, Sora decided to travel to different parts of the world in search of opportunities, and what better way to do it than by flying.</p>
+
+        <p>An airport has a flight network covering <em>N</em> points in the sky connected by <em>M</em> bidirectional flights; it's possible to travel from any point to any other, but the network is not saturated (there exists at least one pair of points without a direct flight between them). Due to strong winds and to avoid collisions between planes, restrictions have been imposed on flights, so it's possible to know, for each flight, how much time <em>W<sub>j</sub></em> a plane will take to go from point <em>U<sub>j</sub></em> to point <em>V<sub>j</sub></em> for each <em>j</em> such that <em>1 ≤ j ≤ M</em>.</p>
+
+        <p>Sora will make <em>T</em> trips. In each trip, he will take a plane from a different airport, and his goal for each trip is to start from point <em>A</em> and reach point <em>B</em>. The planes <strong>always</strong> travel from one point to another via the route that takes the <strong>least</strong> time.</p>
+
+        <p>Sora considers a trip optimal if it takes <em>K</em> units of time to complete it, so using his programming skills, he has decided to add an extra flight to the network. However, this isn't so easy, as doing it carelessly could cause an accident. For the existing network, it is considered safe to add a flight <em>(U, V, W)</em> if it meets the following conditions:</p>
+
+        <ol>
+            <li>There is no existing flight between points <em>U</em> and <em>V</em>.</li>
+            <li>The flight time <em>W</em> is within the range <em>[L, R]</em>.</li>
+        </ol>
+
+        <p>Sora wants to know how many different safe flights exist such that, if added to the network, his trip would be optimal. However, despite being able to do it himself, he preferred to leave this problem to his island friends as training for the OII and as a farewell gift.</p>
+
+        <p>A flight is considered different from another if it connects different points or has a different time.</p>
+
+        <h2>Input</h2>
+
+        <p>The first line contains an integer <em>T</em> — the number of trips.</p>
+
+        <p>The format for each trip is as follows:</p>
+
+        <ul>
+            <li>The first line contains three integers, <em>N</em>, <em>M</em>, <em>K</em> — the number of points, the number of flights, and the optimal time, respectively.</li>
+            <li>The second line contains two integers <em>A</em> and <em>B</em> — the starting and ending points of the trip, respectively.</li>
+            <li>The third line contains two integers <em>L</em> and <em>R</em> — the range of time units the added flight can have.</li>
+            <li>The next <em>M</em> lines each contain three integers <em>U<sub>j</sub></em>, <em>V<sub>j</sub></em>, <em>W<sub>j</sub></em> — the information for each flight: the two points it connects and the time it takes for a plane to travel between them, respectively.</li>
+        </ul>
+
+        <h2>Output</h2>
+
+        <p>The output must contain <em>T</em> lines — the <em>i</em>-th line should contain the number of different safe flights that can be added so that the <em>i</em>-th trip becomes optimal.</p>
+
+        <h2>Constraints</h2>
+
+        <ul>
+            <li><em>1 ≤ T ≤ 4·10<sup>4</sup></em></li>
+            <li><em>3 ≤ N ≤ 10<sup>5</sup></em></li>
+            <li><em>1 ≤ M ≤ 2·10<sup>5</sup></em></li>
+            <li><em>1 ≤ K ≤ 10<sup>14</sup></em></li>
+            <li><em>1 ≤ A, B ≤ N</em></li>
+            <li><em>1 ≤ L ≤ R ≤ 10<sup>9</sup></em></li>
+            <li><em>1 ≤ U<sub>j</sub>, V<sub>j</sub> ≤ N</em></li>
+            <li><em>1 ≤ W<sub>j</sub> ≤ 10<sup>9</sup></em></li>
+            <li><em>∑ N ≤ 10<sup>5</sup></em></li>
+            <li><em>∑ M ≤ 2·10<sup>5</sup></em></li>
+        </ul>
+
+        <h2>Subtasks</h2>
+
+        <p>Let <em>δ(u, v)</em> be the minimum flight time between points <em>u</em> and <em>v</em>.</p>
+
+        <table>
+            <thead>
+                <tr>
+                <th>Subtask</th>
+                <th>Additional Constraints</th>
+                <th>Points</th>
+                <th>Dependencies</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><em>M = N - 1</em>; Point <em>i</em> is connected to point <em>i+1</em> for each <em>i</em> such that <em>1 ≤ i &lt; N</em>; <em>∑ N ≤ 5000</em></td>
+                    <td>6</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><em>∑ N ≤ 50</em>; <em>∑ R-L+1 ≤ 100</em></td>
+                    <td>7</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><em>K &lt; δ(A, B)</em>; <em>W<sub>j</sub> = 2</em> for each <em>j</em> such that <em>1 ≤ j ≤ M</em>; <em>L = R</em></td>
+                    <td>12</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><em>∑ N ≤ 5000</em></td>
+                    <td>17</td>
+                    <td>1-2</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><em>K &lt; δ(A, B)</em>; <em>2 ≤ W<sub>j</sub> ≤ 10<sup>9</sup></em> for each <em>j</em> such that <em>1 ≤ j ≤ M</em></td>
+                    <td>24</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>-</td>
+                    <td>34</td>
+                    <td>1-5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Examples</h2>
+
+        <h3>Input 1</h3>
+
+        <pre>
+    3
+    6 9 6
+    1 2
+    2 6
+    4 6 3
+    1 6 1
+    5 1 1
+    4 3 2
+    3 5 8
+    5 2 6
+    2 6 6
+    1 3 4
+    6 5 7
+    3 2 1
+    3 2
+    1 2
+    3 2 1
+    3 1 2
+    4 4 2024
+    2 4
+    2023 2024
+    2 3 2021
+    2 1 2022
+    4 1 1
+    4 3 2</pre>
+
+        <h3>Output 1</h3>
+
+        <pre>
+    3
+    2
+    0   </pre>
+
+        <div class="explanation">In the first trip, the following flights can be added:</div>
+        <ul class="example_list">
+            <li><em>(1, 2, 6)</em></li>
+            <li><em>(4, 2, 2)</em></li>
+            <li><em>(3, 2, 2)</em></li>
+        </ul>
+
+        <div class="explanation">In the second trip, the following flights can be added:</div>
+        <ul class="example_list">
+            <li><em>(1, 2, 1)</em></li>
+            <li><em>(1, 2, 2)</em></li>
+        </ul>
+
+        <p class="explanation">In the third trip, there is no way to make <em>δ(2, 4) = 2024</em>.</p>
+    </section>
+
+    <section class="side_bar">
+        <h1>Submission</h1>
+        <div>
+            <button class="submit_button">Submit code</button>
+        </div>
+
+        <div class="submissions">
+            <p><a href="#">Submissions</a></p>
+            <p><a href="#">Best submissions</a></p>
+            <p><a href="#">My submissions</a></p>
+        </div>
+
+        <div class="editorial">
+            <p><a href="#">Editorial</a></p>
+        </div>
+
+        <div class="Constraints">
+            <p><b>Points:</b> 100 (partial)</p>
+            <p><b>Time limit:</b> 2.0s</p>
+            <p><b>Memory Limit:</b> 1G</p>
+        </div>
+
+        <div class="extra">
+            <p><b>Author: <span class="author">Leyan_Robaina</span></b></p>
+            <p><b>Type of problem: </b>Dijkstra, Graphs</p>
+        </div>
+
+    </section>
+
+</main>
+    
+
+    <footer>
+        <p><a href="index.html">Codeforces</a> (c) Copyright 2010-2025 Mike Mirzayanov</p>
+        <p>The only programming contests Web 2.0 platform</p>
+        <p>Server time: Mar/29/2025 18:35:59UTC-5 (k3).</p>
+        <p>Desktop version, switch to mobile version.</p>
+        <p>Privacy Policy</p>
+    </footer>
+</body>
+</html>

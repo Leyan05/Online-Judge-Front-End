@@ -1,0 +1,115 @@
+@charset "UTF-8";
+
+/*General layout*/
+
+.content{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+/* Statement styles*/
+
+.statement{
+    margin-left: 70px;
+    margin-right: 30px;
+    line-height: 1.5em;
+}
+
+.statement strong{
+    font-weight: bold;
+}
+
+.statement p{
+    margin-bottom: 10px;
+}
+
+.statement h1{
+    font-weight: 400;
+    font-size: 2em;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px #cccccc solid;
+}
+
+.statement h2{
+    font-size: 1.4em;
+    font-weight: bold;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    border-bottom: 1px #cccccc solid;
+}
+
+.statement h3{
+    font-size: 1.15em;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.statement em{
+    font-family: MJXZERO, MJXTEX-I;
+    font-style: italic;
+    font-size: large;
+}
+
+.statement sup{
+    position: relative;
+    bottom: 1ex;
+    font-size: 80%;
+}
+
+.statement li{
+    margin-bottom: 5px;
+}
+
+.statement .explanation{
+    margin-bottom: 10px;
+}
+
+.statement ul.example_list{
+    padding-left: 30px;
+    list-style: disc;
+}
+
+/* Statement table*/
+
+.statement table{
+    width: 100%;
+}
+
+.statement th{
+    font-weight: bold;
+}
+
+.statement th, .statement td{
+    border: 1px solid #cccccc;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+.statement table thead tr:first-of-type{
+    background-color: var(--color1);
+}
+
+.statement tr > td:not(td:first-of-type){
+    text-align: center;
+}
+
+.statement table tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+.statement pre{
+    background-color: #efefef;
+    text-align: left;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Side bar styles*/
+
+

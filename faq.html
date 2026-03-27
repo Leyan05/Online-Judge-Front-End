@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/footer-and-header-styles.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <title>FAQ</title>
+</head>
+<body>
+    <header>
+        <div class="mobile_nav hide_on_desktop">
+            <div class="bar_mobile">
+                <input type="checkbox" id="nav_menu">
+                <label for="nav_menu"><img class="bars_icon" src="images/icon-bars.png" alt="menu bars"></label>
+                <nav class="hide_on_desktop">
+                    <ul class="mobile_navigation">
+                        <li><a href="index.html" class="nav_img">Home</a></li>
+                        <li><a href="problems.html" class="nav_text">Problems</a></li>
+                        <li><a href="#" class="nav_text">Users</a></li>
+                        <li><a href="contests.html" class="nav_text">Contests</a></li>
+                        <li><a href="faq.html" class="nav_text">FAQ</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="log_mobile">
+                <a href="#" class="log_in">Log in</a>
+                <a href="#" class="log_out">Sign in</a>
+            </div>
+            <div class="side_mobile">
+                <img class="side_bar_icon" src="images/icons-ellipsis-v.png" alt="menu side">
+            </div>
+        </div>
+        <nav class="hide_on_mobile">
+            <ul class="desktop_nav">
+                <li><a href="index.html" class="nav_img"><img class="logo" src="images/codeforces-sponsored-by-ton.png" alt="Codeforces Logo"></a></li>
+                <li><a href="problems.html" class="nav_text">Problems</a></li>
+                <li><a href="#" class="nav_text">Users</a></li>
+                <li><a href="contests.html" class="nav_text">Contests</a></li>
+                <li><a href="faq.html" class="nav_text">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="log_section hide_on_mobile">
+            <a href="#" class="log_in">Log in</a>
+            <a href="#" class="log_out">Sign in</a>
+        </div>
+
+    </header>
+
+    <main>
+        <h1>Frequently Asked Questions</h1>
+        <p>This is the list of frequently asked questions concerning Codeforces work and answers to them.</p>
+        <ol>
+            <li><a href="#q1">What is Codeforces? What kind of a site/resource is it?</a></li>
+            <li><a href="#q2">What should I do to participate in contests? Is preliminary registration required?</a></li>
+            <li><a href="#q3">What are the rules of the contests?</a></li>
+            <li><a href="#q4">What languages can I use to solve problems here? Are there any problem solving examples?</a></li>
+            <li><a href="#q5">I would like to organize a Codeforces round with my problems. What should I do to achieve that? Are the authors entitled to get any reward?</a></li>
+            <li><a href="#q6">What other rules are on Codeforces?</a></li>
+            <li><a href="#q7">Which technical details are useful to know about the Codeforces' testing system?</a></li>
+            <li><a href="#q8">What are the rating and the divisions?</a></li>
+            <li><a href="#q9">What is contribution?</a></li>
+            <li><a href="#q10">What blog posts are useful to take a look at?</a></li>
+            <li><a href="#q11">I've noticed that the site contains the solutions of all the contestants and the previous contests' tests. How is it allowed to use them?</a></li>
+        </ol>
+
+        <h2>Questions and answers</h2>
+        <ol>
+            <li id="q1">
+                <b>What is Codeforces? What kind of a site/resource is it?</b>
+                <p>Codeforces is a project joining people interested in and taking part in programming contests. On one hand, Codeforces is a social network dedicated to programming and programming contests. On the other hand, it is a platform where contests are held regularly, the participant's skills are reflected by their rating and the former contests can be used to prepare. Codeforces constantly develops and we plan to improve the platform to give the participants the opportunity to organize their own contests, filling the project with learning content, developing Codeforces as a training and learning platform.</p>
+            </li>
+            <li id="q2">
+                <b>What should I do to participate in contests? Is preliminary registration required?</b>
+                <p>Contests are regularly held on Codeforces. Participating in them is free and open to everybody. Every month we organize approximately six contests. To participate, you have to be registered on the site (if you have an OpenID or a Gmail account, then you won't even have to memorize the password) and register for the oncoming contest. Make sure that you are present in the list of the users, registered for the contest, before the registration ends. Usually, if you can't take part in the contest officially (e.g. if it's the contest for the second division and you are in the first one), then you can register for the contest to participate out of competition.</p>
+            </li>
+            <li id="q3">
+                <b>What are the rules of the contests?</b>
+                <p>They are usually held according to the <a href="#">original Codeforces rules</a>. If it is specially stated, then the International Collegiate Programming Contest rules ACM-ICPC or some other modifications can be used. In brief, on the contests held by Codeforces rules you write solutions to the problems that are tested during the contest on a very small number of tests. Those who have passed that set of solution tests, their authors can block (refuse to resend the solutions of this task in future even if they find a mistake). Such authors receive the opportunity to look through the sources of other contestants, look for mistakes there and suggest the tests on which these solutions do not work. Thus, you can hack somebody else's solution and earn points through it.
+                    After the contest all the solutions that have passed the pretests and haven't been hacked are tested on the final set of tests. The value of a task decreases during the contest (the faster you solve the problem, the more points you receive), unsuccessful hacks take off the points and the successful ones add them. Please take a look at the detailed version of the rules before participating in the contest.
+                </p>
+            </li>
+            <li id="q4">
+                <b>What languages can I use to solve problems here? Are there any problem solving examples?</b>
+                <p>Read the post <a href="#">"On the technical details on Codeforces"</a>.</p>
+            </li>
+            <li id="q5">
+                <b>I would like to organize a Codeforces round with my problems. What should I do to achieve that? Are the authors entitled to get any reward?</b>
+                <p>Do you want to organize a round? That's great! We are very pleased to hear that. Please, read <a href="#">the post</a>.</p>
+            </li>
+            <li id="q6">
+                <b>What other rules are on Codeforces?</b>
+                <p>We don't have a clear Great Codeforces Code of Conduct. However, of course, here you should behave in accordance with traditional rules of behavior in public places and theme groups. The following rules are, of course, necessary to follow:</p>
+                <ul>
+                    <li>Don't create more than one account, if you have forgotten the password, use the password reminding system.</li>
+                    <li>Do not use harsh, rude or misleading handle.</li>
+                    <li>Do not use anybody photo except yours. It is uncultured and could confuse Codeforces users.</li>
+                    <li>Don't be rude, don't insult other participants and administration, try to be polite and pleasant to communicate with.</li>
+                    <li>When you take part in individual contests, don't talk about the problems with other contestants, don't use somebody else's code or insert it into your solutions. If the contest is a team one, discuss the tasks only with the teammates.</li>
+                    <li>Don't try to destabilize the site's and the checking system's work. Your programs should only interact with the console (for the problems with the standard input and output) or the input and output data files.</li>
+                    <li>Don't publish or spread your solutions and solution ideas during the contest.</li>
+                </ul>
+            </li>
+            <li id="q7">
+                <b>Which technical details are useful to know about the Codeforces' testing system?</b>
+                <p>The Codeforces system resembles classical Online Judges. The solutions are tested on the tests prepared beforehand (or the hacks suggested by other participants). As a result, you receive verdicts, the meaning of which is clear from the title. It should be specially noted that Codeforces does not have the "Presentation Error" verdict, this situation is regarded as "Wrong Answer". All the suspicious verdicts (testing error etc.) are not considered while evaluating the results. That is also true for the solutions that had fallen on test 1 (in the problems containing more than one test).</p>
+            </li>
+            <li id="q8">
+                <b>What are the rating and the divisions?</b>
+                <p>When the contesters take part in Codeforces contest, they raise or lower their rating that reflects their ability to solve the tasks. The rating is a modification of Elo rating, several details can be read in a fuller form. According to the rating, the contestants are split into two divisions: the second one (the weaker one, amateurs) and the first one (the stronger one, pros). The contestants who don't take part in contests and those whose rating is below 1900 belong to the second division. The 1900+ rating means that you're part of the first division. Usually two types of contests are held on Codeforces: for the second division contestants (the first division contestants can take part there out of competition) and for both divisions. The first contest type contains simpler and learning-oriented tasks.</p>
+            </li>
+            <li id="q9">
+                <b>What is contribution?</b>
+                <p>The votes for the posts and comments of a user change his/her contribution. The contribution is intended to show the usefulness of the community user. The contribution counting system is imperfect; in future the rules for its calculation will be changed.</p>
+            </li>
+            <li id="q10">
+                <b>What blog posts are useful to take a look at?</b>
+                <ul>
+                    <li><a href="#">On programming languages and technical aspects</a></li>
+                    <li><a href="#">Codeforces rating</a></li>
+                    <li><a href="#">Codeforces contests' format</a></li>
+                    <li><a href="#">The November Revolution of Colors and Titles (Table of ranks)</a></li>
+                    <li><a href="#">Code preview</a></li>
+                    <li><a href="#">Problems' Materials Publishing</a></li>
+                    <li><a href="#">Unofficial Codeforces FAQ</a></li>
+                </ul>
+            </li>
+            <li id="q11">
+                <b>I've noticed that the site contains the solutions of all the contestants and the previous contests' tests. How is it allowed to use them?</b>
+                <p>In fact, we publish materials from the past contests and they can be used, for example, for individual lessons. Using the materials on other Online Judges, public contests, etc. is prohibited. Be sure to
+                    <a href="#">read the license</a> before using the materials.
+                    In order to <a href="#">view someone else's solution</a>, just click on his id on the page "Status". From the page with the list of tasks you can go to the list of correct decisions for the given task. At the bottom of the "Status" pages (and others with the lists of decisions) there is an option of sorting the solutions on different criteria.</p>
+            </li>
+        </ol>
+
+    </main>
+
+    <footer>
+        <p><a href="index.html">Codeforces</a> (c) Copyright 2010-2025 Mike Mirzayanov</p>
+        <p>The only programming contests Web 2.0 platform</p>
+        <p>Server time: Mar/29/2025 18:35:59UTC-5 (k3).</p>
+        <p>Desktop version, switch to mobile version.</p>
+        <p>Privacy Policy</p>
+    </footer>
+
+</body>
+</html>

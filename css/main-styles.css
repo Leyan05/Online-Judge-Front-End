@@ -1,0 +1,103 @@
+@charset "UTF-8";
+
+/*Post styles*/
+div.post_content{
+    line-height: 1.5em;
+}
+
+div.post_content h1{
+    font-size: 2.4rem;
+    color: var(--color4);
+    margin-bottom: 20px;
+    /*padding-bottom: 10px;
+    border-bottom: 1px #ccc solid;*/
+}
+
+div.post_content p, div.post_content ul{
+    margin-bottom: 10px;
+}
+
+div.post_content ul li{
+    margin-bottom: 5px;
+    list-style-type: disc;
+    margin-left: 30px;
+}
+
+div.post_content p.hi{
+    font-size: 250%;
+    font-weight: 400;
+}
+
+/*Post feedback styles*/
+div.feedback_bar{
+    border: 1px solid rgb(185, 185, 185);
+    margin-top: 1em;
+    height: 2.5em;
+    font-size: larger;
+    position: relative;
+    bottom: 1px;
+    font-weight: bold;
+    color: green;
+    border-radius: 5px;
+}
+
+/*Table styles*/
+table, th, td{
+    border: 1px #ccc solid;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.table_header{
+    background-color: var(--color1);
+    border: 1px #ccc solid;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+th{
+    font-weight: bold;
+}
+
+td, th{
+    padding: 5px;
+    vertical-align: middle;
+}
+
+/*New problems styles*/
+div.recent_problems div.list_header{
+    background-color: var(--color1);
+    border: 1px #ccc solid;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+div.recent_problems ul{
+    border: 1px #ccc solid;
+}
+
+div.recent_problems li{
+    padding: 5px;
+    color: var(--color3);
+}
+
+/*Top users styles*/
+
+div.top_users table td:nth-child(even)::first-letter{
+    color: red;
+}
+
+div.top_users table td:nth-child(even){
+    font-weight: bold;
+}
+

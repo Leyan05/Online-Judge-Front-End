@@ -1,0 +1,107 @@
+@charset "UTF-8";
+
+/*General layout*/
+main{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin-top: 50px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+
+div.side-bar{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+/*Post layout*/
+
+section.post{
+    margin-right: 30px;
+}
+
+div.post_content img{
+    float: right;
+    width: 55%;
+    min-width: 200px;
+    height: auto;
+}
+
+div.post_content .hi{
+    margin-bottom: 20px;
+}
+
+.post_content h1{
+    line-height: normal;
+}
+
+/*Feedback bar layout*/
+div.feedback_bar{
+    display: flex;
+    align-items: center;
+}
+
+/*Side bar layout*/
+div.side_bar{
+    padding-right: 40px;
+}
+
+.top_users, .recent_problems, .upcoming_contests{
+    max-width: 350px;
+}
+
+/*Top users table layout*/
+
+div.top_users{
+    padding-bottom: 30px;
+}
+
+div.top_users table{
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+div.top_users div, div.top_users td, div.top_users th{
+    text-align: center;
+}
+
+/*New problems layout*/
+
+div.recent_problems{
+    margin-bottom: 30px;
+}
+
+div.recent_problems div{
+    text-align: center;
+}
+
+/*Upcoming contests layout*/
+
+div.upcoming_contests div{
+    text-align: center;
+}
+
+div.upcoming_contests table{
+    width: 100%;
+}
+
+div.upcoming_contests div, div.upcoming_contests td, div.upcoming_contests th{
+    text-align: center;
+}
+
+div.upcoming_contests{
+    margin-bottom: 30px;
+}
+
+/* Mobile Styles*/
+@media screen and (max-width: 1050px){
+    main{
+        display: flex !important;
+        flex-direction: column;
+    }
+
+    .side_bar{
+        margin-top: 20px;
+    }
+}
